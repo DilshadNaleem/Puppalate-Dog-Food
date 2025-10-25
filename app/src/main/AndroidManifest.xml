@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PuppalateDogFood"
+        tools:targetApi="31">
+        <activity
+            android:name=".Cart.UpdateOrder"
+            android:exported="false" />
+        <activity
+            android:name=".Cart.OrderHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Cart.OrderManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Cart.CheckoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.NutritionGuides"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Nutitionguide"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.HealthTips"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.HealthTip"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.DietaryRequirements"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.activity_article"
+            android:exported="false" />
+        <activity
+            android:name=".Cart.Checkout_Cart"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Health_Tips"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Dietary_Requirements"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Life_Stages"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.DogBreeds"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Nutrients"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Videos"
+            android:exported="false" />
+        <activity
+            android:name=".UserPackage.Search_users"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.Add_Item"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AddItem"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AdditemActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserPackage.Search_Items"
+            android:exported="false" />
+        <activity
+            android:name=".UserPackage.Account"
+            android:exported="false" />
+        <activity
+            android:name=".ui.theme.Category"
+            android:exported="false" />
+        <activity
+            android:name=".adminBottom.AdminNew"
+            android:exported="false" />
+        <activity
+            android:name=".Admin_activity_main"
+            android:exported="false" />
+        <activity
+            android:name=".Cart.list_item_cart"
+            android:exported="false" />
+        <activity
+            android:name=".Cart.CartMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.EducationalContent"
+            android:exported="false" />
+        <activity
+            android:name=".ui.theme.PetListItem"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContent"
+            android:exported="false" />
+        <activity
+            android:name=".EducationalContentParts.Labrador"
+            android:exported="false" />
+        <activity
+            android:name=".ui.theme.AboutUS"
+            android:exported="false" />
+        <activity
+            android:name=".AppleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewItems"
+            android:exported="false"
+            android:theme="@style/Theme.PuppalateDogFood" />
+        <activity
+            android:name=".listitem"
+            android:exported="false" />
+        <activity
+            android:name=".listView"
+            android:exported="false"
+            android:label="@string/title_activity_list_view"
+            android:theme="@style/Theme.PuppalateDogFood" />
+        <activity
+            android:name=".ui.theme.View_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.theme.View_Items"
+            android:exported="false"
+            android:theme="@style/Theme.PuppalateDogFood" />
+        <activity
+            android:name=".Search"
+            android:exported="false"
+            android:label="@string/title_activity_search"
+            android:theme="@style/Theme.PuppalateDogFood" />
+        <activity
+            android:name=".MainHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewOrders"
+            android:exported="false" />
+        <activity
+            android:name=".ViewCustomers"
+            android:exported="false" />
+        <activity
+            android:name=".Additem"
+            android:exported="false" />
+        <activity
+            android:name=".AddProduct"
+            android:exported="false" />
+        <activity
+            android:name=".Categories"
+            android:exported="false" />
+        <activity
+            android:name=".Category"
+            android:exported="false" />
+        <activity
+            android:name=".ContactUs"
+            android:exported="false" />
+        <activity
+            android:name=".TermsAndConditions"
+            android:exported="false" />
+        <activity
+            android:name=".Cart"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".header"
+            android:exported="false" />
+        <activity
+            android:name=".Main_Menu"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".UserDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".Register"
+            android:exported="false" />
+        <activity
+            android:name=".Register"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

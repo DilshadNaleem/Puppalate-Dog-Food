@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <group
+        android:id="@+id/group1">
+
+        <item
+            android:id="@+id/navAccount"
+            android:title="My Account" />
+
+
+
+        <item
+            android:id="@+id/navSearch"
+            android:title="Search" />
+
+
+        <item
+            android:id="@+id/navContent"
+            android:title="Eduction Content" />
+
+        <item
+            android:id="@+id/navCategory"
+            android:title="Categories" />
+
+    </group>
+
+<group
+    android:id="@+id/group2">
+
+    <item
+        android:id="@+id/navCart"
+        android:title=" Make Orders" />
+
+    <item
+        android:id="@+id/navManageCart"
+        android:title=" Manage Orders" />
+
+
+    <item
+        android:id="@+id/navTerms"
+        android:title="Terms and Conditions" />
+
+</group>
+
+
+    <group
+        android:id="@+id/group3">
+        <item
+            android:id="@+id/navContact"
+            android:title="Contact Us" />
+
+        <item
+            android:id="@+id/navLogout"
+            android:title="Logout" />
+
+        <item
+            android:id="@+id/navShare"
+            android:title="Share" />
+
+    </group>
+
+
+
+
+</menu>
